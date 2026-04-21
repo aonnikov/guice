@@ -40,7 +40,7 @@ maven_install(
         "jakarta.servlet:jakarta.servlet-api:5.0.0",
         "org.apache.struts:struts2-core:2.5.30",
         "org.apache.struts.xwork:xwork-core:2.3.37",
-        "org.ow2.asm:asm:9.5",
+        "org.ow2.asm:asm:9.9.1",
         "org.springframework:spring-core:5.3.18",
         "org.springframework:spring-beans:5.3.18",
         "biz.aQute.bnd:bndlib:2.4.0",
